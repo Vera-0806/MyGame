@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GPU Pipeline/GPU Pipeline.vcxproj" Id="bad66ad0-4de6-41ca-bd2f-74f1818cc2b1" />
+</Solution>

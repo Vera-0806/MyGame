@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Textures">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{88626547-01ca-56ae-b576-872b963cc663}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Models">
+      <UniqueIdentifier>{8360deaa-1c5b-58bf-916a-b293a892e648}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Levels" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\MyGame.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GPU Pipeline.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\RenderSupport.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TriangleDraw.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Window.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Core.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Animation.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\ImagingDraw.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Geometry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Headers\MyGame.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\RenderSupport.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\TriangleDraw.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Window.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Core.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\GraphicsMath.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\GamesEngineeringBase.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Animation.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\GEMLoader.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\ImagingDraw.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Geometry.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Shaders\PulsePS.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\LightsPS.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\TrianglePS.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\TriangleVS.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\AnimatedVS.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Imaging.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Grass.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Sky.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Trees.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Models\acacia_003.gem">
+      <Filter>Models</Filter>
+    </None>
+    <None Include="Models\TRex.gem">
+      <Filter>Models</Filter>
+    </None>
+    <None Include="Levels\MyGame.level">
+      <Filter>Levels</Filter>
+    </None>
+    <None Include="Models\Textures\ImagingTest.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\MyGameGround.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\MyGameStone.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\MyGameStoneNormal.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\MyGameGrass.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\MyGameSky.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\Textures1_alb.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Models\Textures\T-rex_Base_Color_alb.png">
+      <Filter>Textures</Filter>
+    </None>
+    <None Include="Shaders\StaticMesh.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>
